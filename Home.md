@@ -1,3 +1,7 @@
+![image](https://user-images.githubusercontent.com/7611746/197801067-88f9777b-9933-40e7-b090-298f0b6499b9.png)
+
+
+
 **Rexy** is a nextjs boilerplate  where you will find all sorts of standard functionality like authentication, role based authorization, and notification with proper testing.
 
 The boilerplate is built over [nextjs](https://nextjs.org/). 
